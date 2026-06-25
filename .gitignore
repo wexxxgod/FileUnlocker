@@ -1,0 +1,22 @@
+# Byte-compiled
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Build artifacts
+src/FileUnlocker/build/
+src/FileUnlocker/dist/
+src/FileUnlocker/*.spec
+
+# Generated files
+gen_icon.py
+
+# Binaries (use GitHub Releases instead)
+dist/*.exe
+
+# IDE
+.vs/
+.vscode/
+*.sln
